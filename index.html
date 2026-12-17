@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VibeTunes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- En-tête centré -->
+  <header id="app-header">
+    <h1 id="app-title">VibeTunes</h1>
+    <form id="search-form" role="search" onsubmit="return false;">
+      <input id="search-input" type="search" placeholder="Rechercher un titre, un artiste…" aria-label="Recherche">
+      <button id="search-button" type="submit" aria-label="Lancer la recherche">🔍</button>
+    </form>
+  </header>
+
+  <main id="main-content">
+    <!-- Lecteur principal -->
+    <section id="player" aria-label="Lecteur de musique">
+      <div id="cover-art" role="img" aria-label="Pochette du morceau en cours">🎵</div>
+
+      <div id="track-info">
+        <h2 id="track-title">Midnight Neon</h2>
+        <p id="track-artist">Luna Waves</p>
+      </div>
+
+      <div id="progress-section">
+        <span id="time-current">1:12</span>
+        <div id="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="35">
+          <div id="progress-fill"></div>
+        </div>
+        <span id="time-total">3:25</span>
+      </div>
+
+      <div id="controls">
+        <button id="play-btn" class="ctrl-btn" aria-label="Lecture">▶</button>
+        <button id="pause-btn" class="ctrl-btn" aria-label="Pause">⏸</button>
+        <button id="next-btn" class="ctrl-btn" aria-label="Suivant">⏭</button>
+      </div>
+    </section>
+
+    <!-- Meilleurs titres -->
+    <section id="top-tracks" aria-label="Meilleurs titres">
+      <h2 id="top-tracks-title">Meilleurs titres</h2>
+      <div id="top-tracks-scroller">
+        <article id="album-1" class="album-card">
+          <div id="album-1-cover" class="album-cover">🌙</div>
+          <p id="album-1-name" class="album-name">Midnight Neon</p>
+          <p id="album-1-artist" class="album-artist">Luna Waves</p>
+        </article>
+        <article id="album-2" class="album-card">
+          <div id="album-2-cover" class="album-cover">🔥</div>
+          <p id="album-2-name" class="album-name">Solar Flare</p>
+          <p id="album-2-artist" class="album-artist">Kojo Beats</p>
+        </article>
+        <article id="album-3" class="album-card">
+          <div id="album-3-cover" class="album-cover">🌊</div>
+          <p id="album-3-name" class="album-name">Blue Tide</p>
+          <p id="album-3-artist" class="album-artist">Aya Marine</p>
+        </article>
+        <article id="album-4" class="album-card">
+          <div id="album-4-cover" class="album-cover">💜</div>
+          <p id="album-4-name" class="album-name">Velvet Pulse</p>
+          <p id="album-4-artist" class="album-artist">Nova Kane</p>
+        </article>
+        <article id="album-5" class="album-card">
+          <div id="album-5-cover" class="album-cover">🌿</div>
+          <p id="album-5-name" class="album-name">Green Echo</p>
+          <p id="album-5-artist" class="album-artist">Tidal Roots</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="player.js"></script>
+</body>
+</html>
